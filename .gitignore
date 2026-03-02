@@ -1,0 +1,6 @@
+# Ignore the build folder and the binary
+build/
+lenet8_app
+
+# Ignore object files if you ever compile them manually
+*.o
